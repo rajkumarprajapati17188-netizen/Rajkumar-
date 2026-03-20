@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rajkumar | Portfolio</title>
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#111;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+section{
+padding:30px;
+margin:20px;
+background:white;
+border-radius:10px;
+}
+
+h2{
+color:#333;
+}
+
+.skills span{
+background:#007BFF;
+color:white;
+padding:5px 10px;
+margin:5px;
+display:inline-block;
+border-radius:5px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Rajkumar</h1>
+<p>IT Student | AI Tools | Web Development</p>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>
+I am an IT student interested in AI tools, programming and web development. 
+I like creating AI videos and learning new technologies.
+</p>
+</section>
+
+<section>
+<h2>Skills</h2>
+<div class="skills">
+<span>Python</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>AI Tools</span>
+</div>
+</section>
+
+<section>
+<h2>Projects</h2>
+<ul>
+<li>AI Video Creation</li>
+<li>Simple Web Development Projects</li>
+<li>Automation with AI Tools</li>
+</ul>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: yourmail@gmail.com</p>
+<p>GitHub: https://github.com/yourusername</p>
+<p>LinkedIn: https://linkedin.com/in/yourusername</p>
+</section>
+
+<footer>
+<p>© 2026 Rajkumar Portfolio</p>
+</footer>
+
+</body>
+</html>
